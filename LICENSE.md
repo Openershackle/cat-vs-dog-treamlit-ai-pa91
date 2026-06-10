@@ -1,4 +1,4 @@
-# 
+# خفيف Cat vs Dog Classifier with PyTorch and Streamlit قوالب. مع قابلية توسع الذكاء الاصطناعي و اتخاذ القرار الآلي — مُحسَّن لأقصى أداء.
 
 
 
